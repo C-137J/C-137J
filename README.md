@@ -28,7 +28,7 @@ Estudiante de **Ingeniería Mecatrónica en la PUCP** (Lima, Perú). Diseño PCB
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/C-137J/portfolio/blob/main/proyectos/gripper-j.md"><img src="https://raw.githubusercontent.com/C-137J/portfolio/main/assets/img/gripper-j.jpg" alt="Gripper J" height="240"></a><br>
-      <b>Gripper J · PUCP</b><br><sub>Pinza para brazo SCARA · ESP32-C3 · XpoSTEM 2026</sub>
+      <b>Gripper J · PUCP</b><br><sub>Pinza para brazo SCARA · ESP32-C3 · 1.er puesto 2026</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/C-137J/portfolio/blob/main/proyectos/seguidor-solar.md"><img src="https://raw.githubusercontent.com/C-137J/portfolio/main/assets/img/seguidor-solar.jpg" alt="Seguidor solar de dos ejes" height="240"></a><br>
